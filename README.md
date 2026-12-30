@@ -1,4 +1,10 @@
-# Concilia
+# Concilia — CLI de Conciliação Financeira em Centavos
+
+[![CI](https://github.com/geovanesantiago789/concilia/actions/workflows/ci.yml/badge.svg)](https://github.com/geovanesantiago789/concilia/actions/workflows/ci.yml)
+![Node.js 24](https://img.shields.io/badge/Node.js-24%20Zero--Dependencies-339933?logo=nodedotjs&logoColor=white)
+![Precision](https://img.shields.io/badge/Math-Integer%20Cents%20%7C%20Atomic%20Lock-10B981)
+![Security](https://img.shields.io/badge/Security-UTF--8%20%26%20CSV--Injection%20Guard-blue)
+
 
 CLI de conciliação de pagamentos para comparar um lote de pedidos com o extrato de liquidações correspondente. Produz um relatório por referência com valores em centavos e números de linha dos arquivos originais. Referências duplicadas ficam pendentes para revisão, evitando aprovar automaticamente um pareamento ambíguo.
 
