@@ -1,0 +1,9 @@
+{
+  "name": "concilia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.24.0 <25" },
+  "bin": { "concilia": "./src/cli.js" },
+  "scripts": { "test": "node --test" }
+}
